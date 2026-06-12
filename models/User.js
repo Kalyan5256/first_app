@@ -23,7 +23,7 @@ const userSchema = new mongoose.Schema({
     }, 
     role: { 
         type: String, 
-        enum: ['user', 'admin'],  // Only these two values are allowed 
+        enum: ['user', 'admin',"geust"],  // Only these two values are allowed 
         default: 'user' 
     } 
 }, { 
